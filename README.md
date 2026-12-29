@@ -1,7 +1,5 @@
 # STM quadcopter
 
-STILL WORK IN PROGRESS
-
 This repository contains the code that I am developing for the creation of a quadcopter controller. The idea is to use a nucleo STM32 F401RE as the drone controller in order to control correctly each ESC, the accelerometer/gyre and the transmission between user and STM.
 
 This project is inspired by another STM quadcopter developed some years ago by Brokking [here](http://www.brokking.net/ymfc-32_main.html) the link to its webiste and [here](https://www.youtube.com/user/MacPuffdog) the link to his video tutorials.
@@ -27,21 +25,15 @@ Total cost up to now: 79.23 €
 
 Just for initial prototyping I am controlling the drone actions with bluetooth. I am using an HC-05 bluetooth device connected to the STM and I send the control from an adroid app on my phone (arduino bluetooth controller). The app allows me to map to each button on the joystick a specific character. Future implementatios is to use a radio transmitter made with another STM that uses an NRF module.
 
-Tutorials for the complementary filter and kalman filter at [here](https://www.youtube.com/watch?v=BUW2OdAtzBw).
+Tutorials for the complementary filter and kalman filter at [here](https://www.youtube.com/watch?v=BUW2OdAtzBw).\
 A very nice tool that shows real time signal coming from the COM port [serial oscilloscope](https://x-io.co.uk/serial-oscilloscope/)
 
-# TO DO
+# CURRENT STATUS
 
-- Implement computation of angle from gyro data/ signal processing
-- Tune correctly PD/PID
-- Migrate all the code and project to a STM32 Blackpill (STM32 F10F411) + custom PCB
-- create 3d model of frame + print
+Developed a basic controller that balances a single axis using 2 propellers, accelerometer and gyroscope.
+Designed, 3D printed and assembled the quadcopter frame with the electronics.
+Full controller for all 4 propellers (not yet completed)
 
-Useful link for sensor fusion between gyro and accelerometer with kalman filter 
- [here](https://www.telesens.co/2017/05/02/sensor-fusion-part-3-implementation-of-gyro-accel-sensor-fusion/)
-
-
-# SITUATION UP TO NOW
 
 <img src="https://github.com/AlessandroAvi/STM_quadcopter/blob/main/Images/OneAxisPrototype1.jpg" width=70% height=70%>
 
@@ -52,3 +44,14 @@ Useful link for sensor fusion between gyro and accelerometer with kalman filter
 <img src="https://github.com/AlessandroAvi/STM_quadcopter/blob/main/Images/frame_mounted.jpg" width=70% height=70%>
 
 <img src="https://github.com/AlessandroAvi/STM_quadcopter/blob/main/Images/drone.jpg" width=70% height=70%>
+
+
+# TO DO
+
+- Implement computation of angle from gyro data/ signal processing
+- Tune correctly PD/PID
+- Migrate all the code and project to a STM32 Blackpill (STM32 F10F411) + custom PCB
+- create 3d model of frame + print
+
+Useful link for sensor fusion between gyro and accelerometer with kalman filter 
+ [here](https://www.telesens.co/2017/05/02/sensor-fusion-part-3-implementation-of-gyro-accel-sensor-fusion/)
