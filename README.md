@@ -30,9 +30,9 @@ A very nice tool that shows real time signal coming from the COM port [serial os
 
 # CURRENT STATUS
 
-Developed a basic controller that balances a single axis using 2 propellers, accelerometer and gyroscope.
-Designed, 3D printed and assembled the quadcopter frame with the electronics.
-Full controller for all 4 propellers (not yet completed)
+Developed a basic controller that balances a single axis using 2 propellers, accelerometer and gyroscope.\
+Designed, 3D printed and assembled the quadcopter frame with the electronics.\
+Full controller for all 4 propellers (not yet completed)\
 
 
 <img src="https://github.com/AlessandroAvi/STM_quadcopter/blob/main/Images/OneAxisPrototype1.jpg" width=70% height=70%>
